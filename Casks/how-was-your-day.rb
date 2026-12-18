@@ -1,6 +1,6 @@
 cask "how-was-your-day" do
-  version "1.5.0"
-  sha256 "e5f9b5a618bf507be7af63c2fd0bbfe8bfa4ca47357e257754d2d13a27607b42"
+  version "1.6.0"
+  sha256 "ee47d92a73d2245e0d2686b1bb2fa838b6728cd20f033475a5d20c90f82667ae"
 
   url "https://github.com/alepee/how-was-your-day/releases/download/v#{version}/HowWasYourDay.dmg"
   name "How Was Your Day"
